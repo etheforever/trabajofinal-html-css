@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicita un presupuesto sin compromiso para servicios de limpieza profesional en Valencia con JP Reforlimp.">
+    <meta name="keywords" content="presupuesto, cotización, limpieza, Valencia, solicitar">
+    <meta name="author" content="JP Reforlimp">
+    <title>Solicitar Presupuesto - JP Reforlimp</title>
+    
+    <!-- Enlace a la hoja de estilos CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- ===== HEADER Y NAVEGACIÓN ===== -->
+    <header>
+        <div class="header-container">
+            <!-- Logo de la empresa -->
+            <a href="../index.html" class="logo">JP Reforlimp</a>
+            
+            <!-- Menú de navegación -->
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="productos.html">Galería</a></li>
+                    <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <main>
+        <!-- Sección de título -->
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Solicitar Presupuesto</h1>
+                <p class="section-subtitle">Completa el siguiente formulario y nos pondremos en contacto contigo lo antes posible para ofrecerte un presupuesto personalizado sin compromiso.</p>
+            </div>
+        </section>
+
+        <!-- Formulario de presupuesto -->
+        <section class="section section-no-pt">
+            <div class="container">
+                <div class="form-container">
+                    <!-- Formulario con validación HTML5 -->
+                    <form action="#" method="post">
+                        <!-- Campo: Nombre (validado con pattern para solo texto) -->
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input 
+                                type="text" 
+                                id="nombre" 
+                                name="nombre" 
+                                placeholder="Ingresa tu nombre completo"
+                                required
+                                minlength="3"
+                                maxlength="100"
+                                pattern="[A-Za-záéíóúÁÉÍÓÚñÑüÜ\s]+"
+                                title="El nombre solo puede contener letras y espacios"
+                            >
+                        </div>
+
+                        <!-- Campo: Email -->
+                        <div class="form-group">
+                            <label for="email">Correo electrónico *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="ejemplo@correo.com"
+                                required
+                            >
+                        </div>
+
+                        <!-- Campo: Teléfono -->
+                        <div class="form-group">
+                            <label for="telefono">Teléfono *</label>
+                            <input 
+                                type="tel" 
+                                id="telefono" 
+                                name="telefono" 
+                                placeholder="+34 600 000 000"
+                                required
+                                pattern="[0-9+\s\-()]+"
+                                title="Por favor, ingresa un número de teléfono válido"
+                            >
+                        </div>
+
+                        <!-- Campo: Solicite más información (textarea multilínea) -->
+                        <div class="form-group">
+                            <label for="mensaje">Solicite más información *</label>
+                            <textarea 
+                                id="mensaje" 
+                                name="mensaje" 
+                                placeholder="Describe el tipo de servicio que necesitas, tamaño del espacio, frecuencia deseada y cualquier otra información relevante..."
+                                required
+                                minlength="10"
+                                maxlength="1000"
+                            ></textarea>
+                        </div>
+
+                        <!-- Checkbox: Política de Privacidad -->
+                        <div class="form-checkbox">
+                            <input 
+                                type="checkbox" 
+                                id="privacidad" 
+                                name="privacidad" 
+                                required
+                            >
+                            <label for="privacidad">
+                                Acepto la <a href="#" class="privacy-link">Política de Privacidad</a> de la empresa *
+                            </label>
+                        </div>
+
+                        <!-- Información adicional -->
+                        <p class="form-info-text">
+                            Los campos marcados con * son obligatorios. Tus datos serán tratados de forma confidencial y utilizados únicamente para responder a tu solicitud.
+                        </p>
+
+                        <!-- Botón de envío -->
+                        <button type="submit" class="btn btn-primary btn-full-width">
+                            Enviar Solicitud de Presupuesto
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Información adicional sobre el proceso -->
+        <section class="section section-light">
+            <div class="container">
+                <h2 class="section-title">¿Cómo Funciona?</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>1. Completa el Formulario</h3>
+                        <p>Rellena el formulario con tus datos y describe el servicio que necesitas. Cuanta más información nos proporciones, más preciso será el presupuesto.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>2. Recibe tu Presupuesto</h3>
+                        <p>En un plazo máximo de 24 horas, recibirás un presupuesto personalizado y detallado sin ningún compromiso por tu parte.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>3. Agenda tu Servicio</h3>
+                        <p>Si el presupuesto se ajusta a tus necesidades, agenda el servicio en el horario que mejor te convenga. ¡Así de fácil!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de precios orientativos -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Precios Orientativos</h2>
+                <p class="section-subtitle">Estos son algunos de nuestros precios de referencia. El presupuesto final dependerá del tipo de servicio, tamaño del espacio y frecuencia.</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Limpieza por Horas</h3>
+                        <p class="precio-destacado">desde 8€/h</p>
+                        <p>Servicio de limpieza flexible por horas. Ideal para limpiezas puntuales o mantenimiento regular.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Pisos Turísticos</h3>
+                        <p class="precio-destacado">desde 30€</p>
+                        <p>Limpieza completa entre huéspedes, incluyendo cambio de ropa de cama y desinfección.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Oficinas</h3>
+                        <p class="precio-destacado">desde 50€</p>
+                        <p>Mantenimiento periódico de oficinas. Precios especiales para contratos mensuales.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action alternativo -->
+        <section class="section section-primary">
+            <div class="container">
+                <h2 class="section-title">¿Prefieres Contactarnos Directamente?</h2>
+                <p class="section-subtitle">Si tienes alguna duda o prefieres hablar con nosotros antes de solicitar el presupuesto, no dudes en contactarnos.</p>
+                <div class="hero-buttons">
+                    <a href="contacto.html" class="btn btn-secondary">Ir a Contacto</a>
+                    <a href="tel:+34668520159" class="btn btn-transparent-white">Llamar Ahora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER (PIE DE PÁGINA) ===== -->
+    <footer>
+        <div class="footer-container">
+            <!-- Información de la empresa -->
+            <div class="footer-section">
+                <h3>JP Reforlimp</h3>
+                <p>Servicios de limpieza profesional en Valencia. Calidad garantizada y atención personalizada.</p>
+                
+                <!-- Enlaces a redes sociales -->
+                <div class="social-links">
+                    <a href="https://www.facebook.com" target="_blank" title="Facebook">f</a>
+                    <a href="https://www.instagram.com" target="_blank" title="Instagram">i</a>
+                    <a href="https://www.twitter.com" target="_blank" title="Twitter">t</a>
+                    <a href="https://www.linkedin.com" target="_blank" title="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <!-- Enlaces rápidos -->
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="../index.html">Inicio</a></p>
+                <p><a href="productos.html">Galería de Servicios</a></p>
+                <p><a href="presupuesto.html">Solicitar Presupuesto</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+
+            <!-- Información de contacto -->
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><strong>Dirección:</strong> Valencia, España</p>
+                <p><strong>Teléfono:</strong> +34 668 520 159</p>
+                <p><strong>Email:</strong> jpreforlimp@gmail.com</p>
+                <p><strong>Horario:</strong> Dom - Dom, 8:00 - 23:00</p>
+            </div>
+
+            <!-- Aviso legal -->
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <p><a href="#">Política de Privacidad</a></p>
+                <p><a href="#">Términos y Condiciones</a></p>
+                <p><a href="#">Aviso Legal</a></p>
+                <p><a href="#">Cookies</a></p>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 JP Reforlimp. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
